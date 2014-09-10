@@ -26,7 +26,7 @@ The trees' grammars must be writen following the grammar :
     Rules ::= Rule | Rule Rules
     Rule ::= RuleName '::=' Components
     RuleName ::= <string>
-    Components ::= SEQ(RuleName) | Component | Component * Components
+    Components ::= Component | Component * Components
     Component ::= RuleName | '<1>' | '<z>' | '<z^ <int> >'
 
 The grammar is directly translated into a functional equation's system in order to find its singularity and then compute its evaluation at this singularity.
