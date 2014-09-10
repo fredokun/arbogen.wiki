@@ -31,7 +31,7 @@ The trees' grammars must be writen following the grammar :
 
 The grammar is directly translated into a functional equation's system in order to find its singularity and then compute its evaluation at this singularity.
 
-A important remark is that a functional equation's system does not directly correspond to a generative grammar. To bypass this problem we give a bit of semantic to the rule's declaration : a rule composed only by sum of rule's name is considered as an indirection. So, in the generated trees, this rule will never appear.
+
 
 For example, if we take the following grammar of unary-binary trees, the rule `UBTree` will never appear :
 
