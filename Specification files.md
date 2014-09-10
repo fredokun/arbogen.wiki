@@ -1,5 +1,3 @@
-# Specification files
-
 Arbogen specification files (.spec files) are used to define trees'
 grammars and set parameters of the Boltzmann generator. Options must
 be defined before the grammar.
