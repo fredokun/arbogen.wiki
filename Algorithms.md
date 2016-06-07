@@ -1,5 +1,5 @@
 # Boltzmann sampling
 
-# Newton's iteration
+# Simple iteration
 
 # Simulation
