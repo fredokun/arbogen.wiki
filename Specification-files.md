@@ -8,7 +8,7 @@ The list of available options is :
 * `min` : the minimum weight of generated trees
 * `max` : the maximu weight of generated trees
 * `zstart` : the value where the search of the singularity begin
-* `eps1` : the initial parameter controlling the precision of the fix point found during the Newton's iteration
+* `eps1` : the initial parameter controlling the precision of the fix point found during the simple iteration
 * `eps2` : the initial parameter controlling the precision of the combinatorial system's singularity
 * `eps1_factor` : the refinement factor for eps1 (should be postive and less than 1)
 * `eps2_factor` : the refinement factor for eps2 (should be postive and less than 1)
